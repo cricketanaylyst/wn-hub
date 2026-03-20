@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wicket Not</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body {
+  font-family: Arial;
+  text-align: center;
+  margin: 0;
+  color: white;
+
+  /* Background image */
+  background: url('wicket.png') no-repeat center center/cover;
+}
+
+/* Overlay for dark effect */
+.overlay {
+  background: rgba(0,0,0,0.6);
+  min-height: 100vh;
+  padding-bottom: 20px;
+}
+
+.header {
+  background: orange;
+  padding: 10px;
+  font-weight: bold;
+  color: black;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #ff4dc4;
+  text-shadow: 0 0 10px #ff4dc4, 0 0 25px #ff4dc4;
+}
+
+.people {
+  margin: 10px;
+  font-weight: bold;
+}
+
+.box {
+  background: white;
+  color: black;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.timer {
+  background: black;
+  color: yellow;
+  padding: 12px;
+  font-size: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.button {
+  background: #16a34a;
+  color: white;
+  padding: 16px 25px;
+  margin: 20px;
+  border-radius: 40px;
+  font-size: 18px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.footer {
+  font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="header">🔥 TODAY MATCH PREDICTION 🔥</div>
+
+<div class="title">WICKET NOT</div>
+
+<p class="people" id="people"></p>
+
+<div class="box">
+  <h2 style="color:red;">AAJ KA MATCH JACKPOT 🚀</h2>
+  
+  <p>• Open Post Aayega</p>
+  <p>• 100% Free</p>
+  <p>• Limited Users</p>
+
+  <div class="timer" id="countdown">02:00</div>
+</div>
+
+<a href="https://t.me/Wicketnot77" class="button">
+👉 JOIN TELEGRAM NOW 👈
+</a>
+
+<div class="footer">
+Sirf 5 min baki hai ⏳<br>
+⚠️ For Entertainment Purpose Only
+</div>
+
+</div>
+
+<script>
+
+// Random people
+let randomPeople = Math.floor(Math.random() * 300) + 300;
+document.getElementById("people").innerHTML =
+  randomPeople + " people waiting for link";
+
+// Timer
+let time = 120;
+
+setInterval(() => {
+  let min = Math.floor(time / 60);
+  let sec = time % 60;
+
+  document.getElementById("countdown").innerHTML =
+    (min < 10 ? "0" + min : min) + ":" +
+    (sec < 10 ? "0" + sec : sec);
+
+  time--;
+
+  if (time < 0) time = 120;
+
+}, 1000);
+
+</script>
+
+</body>
+</html>
